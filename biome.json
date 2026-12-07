@@ -1,0 +1,44 @@
+{
+	"$schema": "https://biomejs.dev/schemas/2.2.4/schema.json",
+	"vcs": {
+		"enabled": true,
+		"clientKind": "git",
+		"useIgnoreFile": true
+	},
+	"files": {
+		"ignoreUnknown": false,
+		"includes": [
+			"**/src/**/*",
+			"pages/**/*",
+			"app/**/*",
+			"lib/**/*",
+			"e2e/**/*",
+			"**/.vscode/**/*",
+			"**/index.html",
+			"**/next.config.ts",
+			"**/proxy.ts",
+			"**/middleware.ts",
+			"**/instrumentation.ts",
+			"**/playwright.config.ts",
+			"!**/src/styles.css",
+			"!**/src/sds-typography.css",
+			"!**/e2e/fixtures/responses/**/*"
+		]
+	},
+	"formatter": {
+		"enabled": true,
+		"indentStyle": "tab"
+	},
+	"assist": { "actions": { "source": { "organizeImports": "on" } } },
+	"linter": {
+		"enabled": true,
+		"rules": {
+			"recommended": true
+		}
+	},
+	"javascript": {
+		"formatter": {
+			"quoteStyle": "double"
+		}
+	}
+}

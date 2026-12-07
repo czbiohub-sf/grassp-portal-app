@@ -1,0 +1,58 @@
+services:
+  mongodb:
+    image: mongodb/mongodb-atlas-local:8.0
+    container_name: proteinxlocation-mongodb
+    hostname: mongodb
+    restart: unless-stopped
+    ports:
+      - "127.0.0.1:27017:27017"
+    volumes:
+      - mongodb_data:/data/db
+    environment:
+      DO_NOT_TRACK: 1
+
+  mongo-express:
+    image: mongo-express:latest
+    container_name: proteinxlocation-mongo-express
+    restart: unless-stopped
+    ports:
+      - "127.0.0.1:8081:8081"
+    environment:
+      ME_CONFIG_MONGODB_URL: mongodb://mongodb:27017/
+      ME_CONFIG_BASICAUTH: "false"
+    depends_on:
+      - mongodb
+
+  cli:
+    build:
+      context: cli/proteinxlocation-cli
+    volumes:
+      - ./cli/proteinxlocation-cli/src:/app/cli/proteinxlocation-cli/src
+      - ./cli/proteinxlocation-cli/3d-umap-generator/anndata_to_zarr_umap.py:/app/anndata_to_zarr_umap.py
+      # Dataset dir. In this (default) mode the CLI downloads h5ad files here from
+      # the remote, so it must be writable. ./datasets is gitignored.
+      - ./datasets:/app/datasets
+      - ./generated-3d-umaps:/app/generated-3d-umaps
+      # Persisted UniProt JSON cache so re-imports don't re-download (~minutes/run).
+      - ./cli/proteinxlocation-cli/.uniprot-cache:/app/uniprot-cache
+      # Persisted integrated-map h5ad cache (pan-human map etc.) so the disposable
+      # DB re-imports from disk instead of re-downloading on every container recreate.
+      - ./cli/proteinxlocation-cli/.integrated-maps:/app/integrated-maps
+    ports:
+      - "127.0.0.1:3001:8000"
+    environment:
+      MONGODB_URI: mongodb://mongodb:27017/
+      # Where to cache downloaded UniProt JSON (see volume mount above).
+      UNIPROT_CACHE_DIR: /app/uniprot-cache
+      DATASETS_BUCKET: ${DATASETS_BUCKET:-}
+      DATASETS_PREFIX: ${DATASETS_PREFIX:-}
+      AWS_REGION: ${AWS_REGION:-us-west-2}
+      AWS_ACCESS_KEY_ID: ${AWS_ACCESS_KEY_ID:-}
+      AWS_SECRET_ACCESS_KEY: ${AWS_SECRET_ACCESS_KEY:-}
+      AWS_SESSION_TOKEN: ${AWS_SESSION_TOKEN:-}
+    depends_on:
+      - mongodb
+    restart: unless-stopped
+
+volumes:
+  mongodb_data:

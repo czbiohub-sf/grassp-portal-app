@@ -1,0 +1,1434 @@
+@utility prose-sds-body-l-400-narrow {
+  font-family: var(--font-inter), Inter, -apple-system, BlinkMacSystemFont, Segoe UI, Roboto, Helvetica Neue, Helvetica, Arial, sans-serif;
+  font-size: 16px;
+  font-style: normal;
+  font-variant-numeric: normal;
+  font-weight: 400;
+  letter-spacing: 0px;
+  line-height: 26px;
+}
+@utility prose-sds-body-l-400-wide {
+  font-family: var(--font-inter), Inter, -apple-system, BlinkMacSystemFont, Segoe UI, Roboto, Helvetica Neue, Helvetica, Arial, sans-serif;
+  font-size: 18px;
+  font-style: normal;
+  font-variant-numeric: normal;
+  font-weight: 400;
+  letter-spacing: 0px;
+  line-height: 28px;
+}
+@utility prose-sds-body-l-500-narrow {
+  font-family: var(--font-inter), Inter, -apple-system, BlinkMacSystemFont, Segoe UI, Roboto, Helvetica Neue, Helvetica, Arial, sans-serif;
+  font-size: 16px;
+  font-style: normal;
+  font-variant-numeric: normal;
+  font-weight: 500;
+  letter-spacing: 0px;
+  line-height: 26px;
+}
+@utility prose-sds-body-l-500-wide {
+  font-family: var(--font-inter), Inter, -apple-system, BlinkMacSystemFont, Segoe UI, Roboto, Helvetica Neue, Helvetica, Arial, sans-serif;
+  font-size: 18px;
+  font-style: normal;
+  font-variant-numeric: normal;
+  font-weight: 500;
+  letter-spacing: 0px;
+  line-height: 28px;
+}
+@utility prose-sds-body-l-600-narrow {
+  font-family: var(--font-inter), Inter, -apple-system, BlinkMacSystemFont, Segoe UI, Roboto, Helvetica Neue, Helvetica, Arial, sans-serif;
+  font-size: 16px;
+  font-style: normal;
+  font-variant-numeric: normal;
+  font-weight: 600;
+  letter-spacing: 0px;
+  line-height: 26px;
+}
+@utility prose-sds-body-l-600-wide {
+  font-family: var(--font-inter), Inter, -apple-system, BlinkMacSystemFont, Segoe UI, Roboto, Helvetica Neue, Helvetica, Arial, sans-serif;
+  font-size: 18px;
+  font-style: normal;
+  font-variant-numeric: normal;
+  font-weight: 600;
+  letter-spacing: 0px;
+  line-height: 28px;
+}
+@utility prose-sds-body-m-400-narrow {
+  font-family: var(--font-inter), Inter, -apple-system, BlinkMacSystemFont, Segoe UI, Roboto, Helvetica Neue, Helvetica, Arial, sans-serif;
+  font-size: 14px;
+  font-style: normal;
+  font-variant-numeric: normal;
+  font-weight: 400;
+  letter-spacing: 0px;
+  line-height: 24px;
+}
+@utility prose-sds-body-m-400-wide {
+  font-family: var(--font-inter), Inter, -apple-system, BlinkMacSystemFont, Segoe UI, Roboto, Helvetica Neue, Helvetica, Arial, sans-serif;
+  font-size: 16px;
+  font-style: normal;
+  font-variant-numeric: normal;
+  font-weight: 400;
+  letter-spacing: 0px;
+  line-height: 26px;
+}
+@utility prose-sds-body-m-500-narrow {
+  font-family: var(--font-inter), Inter, -apple-system, BlinkMacSystemFont, Segoe UI, Roboto, Helvetica Neue, Helvetica, Arial, sans-serif;
+  font-size: 14px;
+  font-style: normal;
+  font-variant-numeric: normal;
+  font-weight: 500;
+  letter-spacing: 0px;
+  line-height: 24px;
+}
+@utility prose-sds-body-m-500-wide {
+  font-family: var(--font-inter), Inter, -apple-system, BlinkMacSystemFont, Segoe UI, Roboto, Helvetica Neue, Helvetica, Arial, sans-serif;
+  font-size: 16px;
+  font-style: normal;
+  font-variant-numeric: normal;
+  font-weight: 500;
+  letter-spacing: 0px;
+  line-height: 26px;
+}
+@utility prose-sds-body-m-600-narrow {
+  font-family: var(--font-inter), Inter, -apple-system, BlinkMacSystemFont, Segoe UI, Roboto, Helvetica Neue, Helvetica, Arial, sans-serif;
+  font-size: 14px;
+  font-style: normal;
+  font-variant-numeric: normal;
+  font-weight: 600;
+  letter-spacing: 0px;
+  line-height: 24px;
+}
+@utility prose-sds-body-m-600-wide {
+  font-family: var(--font-inter), Inter, -apple-system, BlinkMacSystemFont, Segoe UI, Roboto, Helvetica Neue, Helvetica, Arial, sans-serif;
+  font-size: 16px;
+  font-style: normal;
+  font-variant-numeric: normal;
+  font-weight: 600;
+  letter-spacing: 0px;
+  line-height: 26px;
+}
+@utility prose-sds-body-s-400-narrow {
+  font-family: var(--font-inter), Inter, -apple-system, BlinkMacSystemFont, Segoe UI, Roboto, Helvetica Neue, Helvetica, Arial, sans-serif;
+  font-size: 14px;
+  font-style: normal;
+  font-variant-numeric: normal;
+  font-weight: 400;
+  letter-spacing: 0px;
+  line-height: 24px;
+}
+@utility prose-sds-body-s-400-wide {
+  font-family: var(--font-inter), Inter, -apple-system, BlinkMacSystemFont, Segoe UI, Roboto, Helvetica Neue, Helvetica, Arial, sans-serif;
+  font-size: 14px;
+  font-style: normal;
+  font-variant-numeric: normal;
+  font-weight: 400;
+  letter-spacing: 0px;
+  line-height: 24px;
+}
+@utility prose-sds-body-s-500-narrow {
+  font-family: var(--font-inter), Inter, -apple-system, BlinkMacSystemFont, Segoe UI, Roboto, Helvetica Neue, Helvetica, Arial, sans-serif;
+  font-size: 14px;
+  font-style: normal;
+  font-variant-numeric: normal;
+  font-weight: 500;
+  letter-spacing: 0px;
+  line-height: 24px;
+}
+@utility prose-sds-body-s-500-wide {
+  font-family: var(--font-inter), Inter, -apple-system, BlinkMacSystemFont, Segoe UI, Roboto, Helvetica Neue, Helvetica, Arial, sans-serif;
+  font-size: 14px;
+  font-style: normal;
+  font-variant-numeric: normal;
+  font-weight: 500;
+  letter-spacing: 0px;
+  line-height: 24px;
+}
+@utility prose-sds-body-s-600-narrow {
+  font-family: var(--font-inter), Inter, -apple-system, BlinkMacSystemFont, Segoe UI, Roboto, Helvetica Neue, Helvetica, Arial, sans-serif;
+  font-size: 14px;
+  font-style: normal;
+  font-variant-numeric: normal;
+  font-weight: 600;
+  letter-spacing: 0px;
+  line-height: 24px;
+}
+@utility prose-sds-body-s-600-wide {
+  font-family: var(--font-inter), Inter, -apple-system, BlinkMacSystemFont, Segoe UI, Roboto, Helvetica Neue, Helvetica, Arial, sans-serif;
+  font-size: 14px;
+  font-style: normal;
+  font-variant-numeric: normal;
+  font-weight: 600;
+  letter-spacing: 0px;
+  line-height: 24px;
+}
+@utility prose-sds-body-xs-400-narrow {
+  font-family: var(--font-inter), Inter, -apple-system, BlinkMacSystemFont, Segoe UI, Roboto, Helvetica Neue, Helvetica, Arial, sans-serif;
+  font-size: 13px;
+  font-style: normal;
+  font-variant-numeric: normal;
+  font-weight: 400;
+  letter-spacing: 0px;
+  line-height: 20px;
+}
+@utility prose-sds-body-xs-400-wide {
+  font-family: var(--font-inter), Inter, -apple-system, BlinkMacSystemFont, Segoe UI, Roboto, Helvetica Neue, Helvetica, Arial, sans-serif;
+  font-size: 13px;
+  font-style: normal;
+  font-variant-numeric: normal;
+  font-weight: 400;
+  letter-spacing: 0px;
+  line-height: 20px;
+}
+@utility prose-sds-body-xs-500-narrow {
+  font-family: var(--font-inter), Inter, -apple-system, BlinkMacSystemFont, Segoe UI, Roboto, Helvetica Neue, Helvetica, Arial, sans-serif;
+  font-size: 13px;
+  font-style: normal;
+  font-variant-numeric: normal;
+  font-weight: 500;
+  letter-spacing: 0px;
+  line-height: 20px;
+}
+@utility prose-sds-body-xs-500-wide {
+  font-family: var(--font-inter), Inter, -apple-system, BlinkMacSystemFont, Segoe UI, Roboto, Helvetica Neue, Helvetica, Arial, sans-serif;
+  font-size: 13px;
+  font-style: normal;
+  font-variant-numeric: normal;
+  font-weight: 500;
+  letter-spacing: 0px;
+  line-height: 20px;
+}
+@utility prose-sds-body-xs-600-narrow {
+  font-family: var(--font-inter), Inter, -apple-system, BlinkMacSystemFont, Segoe UI, Roboto, Helvetica Neue, Helvetica, Arial, sans-serif;
+  font-size: 13px;
+  font-style: normal;
+  font-variant-numeric: normal;
+  font-weight: 600;
+  letter-spacing: 0px;
+  line-height: 20px;
+}
+@utility prose-sds-body-xs-600-wide {
+  font-family: var(--font-inter), Inter, -apple-system, BlinkMacSystemFont, Segoe UI, Roboto, Helvetica Neue, Helvetica, Arial, sans-serif;
+  font-size: 13px;
+  font-style: normal;
+  font-variant-numeric: normal;
+  font-weight: 600;
+  letter-spacing: 0px;
+  line-height: 20px;
+}
+@utility prose-sds-body-xxs-400-narrow {
+  font-family: var(--font-inter), Inter, -apple-system, BlinkMacSystemFont, Segoe UI, Roboto, Helvetica Neue, Helvetica, Arial, sans-serif;
+  font-size: 12px;
+  font-style: normal;
+  font-variant-numeric: normal;
+  font-weight: 400;
+  letter-spacing: 0.06px;
+  line-height: 18px;
+}
+@utility prose-sds-body-xxs-400-wide {
+  font-family: var(--font-inter), Inter, -apple-system, BlinkMacSystemFont, Segoe UI, Roboto, Helvetica Neue, Helvetica, Arial, sans-serif;
+  font-size: 12px;
+  font-style: normal;
+  font-variant-numeric: normal;
+  font-weight: 400;
+  letter-spacing: 0.06px;
+  line-height: 18px;
+}
+@utility prose-sds-body-xxs-500-narrow {
+  font-family: var(--font-inter), Inter, -apple-system, BlinkMacSystemFont, Segoe UI, Roboto, Helvetica Neue, Helvetica, Arial, sans-serif;
+  font-size: 12px;
+  font-style: normal;
+  font-variant-numeric: normal;
+  font-weight: 500;
+  letter-spacing: 0.06px;
+  line-height: 18px;
+}
+@utility prose-sds-body-xxs-500-wide {
+  font-family: var(--font-inter), Inter, -apple-system, BlinkMacSystemFont, Segoe UI, Roboto, Helvetica Neue, Helvetica, Arial, sans-serif;
+  font-size: 12px;
+  font-style: normal;
+  font-variant-numeric: normal;
+  font-weight: 500;
+  letter-spacing: 0.06px;
+  line-height: 18px;
+}
+@utility prose-sds-body-xxs-600-narrow {
+  font-family: var(--font-inter), Inter, -apple-system, BlinkMacSystemFont, Segoe UI, Roboto, Helvetica Neue, Helvetica, Arial, sans-serif;
+  font-size: 12px;
+  font-style: normal;
+  font-variant-numeric: normal;
+  font-weight: 600;
+  letter-spacing: 0.06px;
+  line-height: 18px;
+}
+@utility prose-sds-body-xxs-600-wide {
+  font-family: var(--font-inter), Inter, -apple-system, BlinkMacSystemFont, Segoe UI, Roboto, Helvetica Neue, Helvetica, Arial, sans-serif;
+  font-size: 12px;
+  font-style: normal;
+  font-variant-numeric: normal;
+  font-weight: 600;
+  letter-spacing: 0.06px;
+  line-height: 18px;
+}
+@utility prose-sds-body-xxxs-400-narrow {
+  font-family: var(--font-inter), Inter, -apple-system, BlinkMacSystemFont, Segoe UI, Roboto, Helvetica Neue, Helvetica, Arial, sans-serif;
+  font-size: 12px;
+  font-style: normal;
+  font-variant-numeric: normal;
+  font-weight: 400;
+  letter-spacing: 0.06px;
+  line-height: 18px;
+}
+@utility prose-sds-body-xxxs-400-wide {
+  font-family: var(--font-inter), Inter, -apple-system, BlinkMacSystemFont, Segoe UI, Roboto, Helvetica Neue, Helvetica, Arial, sans-serif;
+  font-size: 11px;
+  font-style: normal;
+  font-variant-numeric: normal;
+  font-weight: 400;
+  letter-spacing: 0.06px;
+  line-height: 16px;
+}
+@utility prose-sds-body-xxxs-500-narrow {
+  font-family: var(--font-inter), Inter, -apple-system, BlinkMacSystemFont, Segoe UI, Roboto, Helvetica Neue, Helvetica, Arial, sans-serif;
+  font-size: 12px;
+  font-style: normal;
+  font-variant-numeric: normal;
+  font-weight: 500;
+  letter-spacing: 0.06px;
+  line-height: 18px;
+}
+@utility prose-sds-body-xxxs-500-wide {
+  font-family: var(--font-inter), Inter, -apple-system, BlinkMacSystemFont, Segoe UI, Roboto, Helvetica Neue, Helvetica, Arial, sans-serif;
+  font-size: 11px;
+  font-style: normal;
+  font-variant-numeric: normal;
+  font-weight: 500;
+  letter-spacing: 0.06px;
+  line-height: 16px;
+}
+@utility prose-sds-body-xxxs-600-narrow {
+  font-family: var(--font-inter), Inter, -apple-system, BlinkMacSystemFont, Segoe UI, Roboto, Helvetica Neue, Helvetica, Arial, sans-serif;
+  font-size: 12px;
+  font-style: normal;
+  font-variant-numeric: normal;
+  font-weight: 600;
+  letter-spacing: 0.06px;
+  line-height: 18px;
+}
+@utility prose-sds-body-xxxs-600-wide {
+  font-family: var(--font-inter), Inter, -apple-system, BlinkMacSystemFont, Segoe UI, Roboto, Helvetica Neue, Helvetica, Arial, sans-serif;
+  font-size: 11px;
+  font-style: normal;
+  font-variant-numeric: normal;
+  font-weight: 600;
+  letter-spacing: 0.06px;
+  line-height: 16px;
+}
+@utility prose-sds-body-xxxxs-400-narrow {
+  font-family: var(--font-inter), Inter, -apple-system, BlinkMacSystemFont, Segoe UI, Roboto, Helvetica Neue, Helvetica, Arial, sans-serif;
+  font-size: 10px;
+  font-style: normal;
+  font-variant-numeric: normal;
+  font-weight: 400;
+  letter-spacing: 0.06px;
+  line-height: 14px;
+}
+@utility prose-sds-body-xxxxs-400-wide {
+  font-family: var(--font-inter), Inter, -apple-system, BlinkMacSystemFont, Segoe UI, Roboto, Helvetica Neue, Helvetica, Arial, sans-serif;
+  font-size: 10px;
+  font-style: normal;
+  font-variant-numeric: normal;
+  font-weight: 400;
+  letter-spacing: 0.06px;
+  line-height: 14px;
+}
+@utility prose-sds-body-xxxxs-500-narrow {
+  font-family: var(--font-inter), Inter, -apple-system, BlinkMacSystemFont, Segoe UI, Roboto, Helvetica Neue, Helvetica, Arial, sans-serif;
+  font-size: 10px;
+  font-style: normal;
+  font-variant-numeric: normal;
+  font-weight: 500;
+  letter-spacing: 0.06px;
+  line-height: 14px;
+}
+@utility prose-sds-body-xxxxs-500-wide {
+  font-family: var(--font-inter), Inter, -apple-system, BlinkMacSystemFont, Segoe UI, Roboto, Helvetica Neue, Helvetica, Arial, sans-serif;
+  font-size: 10px;
+  font-style: normal;
+  font-variant-numeric: normal;
+  font-weight: 500;
+  letter-spacing: 0.06px;
+  line-height: 14px;
+}
+@utility prose-sds-body-xxxxs-600-narrow {
+  font-family: var(--font-inter), Inter, -apple-system, BlinkMacSystemFont, Segoe UI, Roboto, Helvetica Neue, Helvetica, Arial, sans-serif;
+  font-size: 10px;
+  font-style: normal;
+  font-variant-numeric: normal;
+  font-weight: 600;
+  letter-spacing: 0.06px;
+  line-height: 14px;
+}
+@utility prose-sds-body-xxxxs-600-wide {
+  font-family: var(--font-inter), Inter, -apple-system, BlinkMacSystemFont, Segoe UI, Roboto, Helvetica Neue, Helvetica, Arial, sans-serif;
+  font-size: 10px;
+  font-style: normal;
+  font-variant-numeric: normal;
+  font-weight: 600;
+  letter-spacing: 0.06px;
+  line-height: 14px;
+}
+@utility prose-sds-caps-xxs-600-narrow {
+  font-family: var(--font-inter), Inter, -apple-system, BlinkMacSystemFont, Segoe UI, Roboto, Helvetica Neue, Helvetica, Arial, sans-serif;
+  font-size: 12px;
+  font-style: normal;
+  font-variant-numeric: normal;
+  font-weight: 600;
+  letter-spacing: 0.4px;
+  line-height: 18px;
+  text-transform: uppercase;
+}
+@utility prose-sds-caps-xxs-600-wide {
+  font-family: var(--font-inter), Inter, -apple-system, BlinkMacSystemFont, Segoe UI, Roboto, Helvetica Neue, Helvetica, Arial, sans-serif;
+  font-size: 12px;
+  font-style: normal;
+  font-variant-numeric: normal;
+  font-weight: 600;
+  letter-spacing: 0.4px;
+  line-height: 18px;
+  text-transform: uppercase;
+}
+@utility prose-sds-caps-xxxs-600-narrow {
+  font-family: var(--font-inter), Inter, -apple-system, BlinkMacSystemFont, Segoe UI, Roboto, Helvetica Neue, Helvetica, Arial, sans-serif;
+  font-size: 11px;
+  font-style: normal;
+  font-variant-numeric: normal;
+  font-weight: 600;
+  letter-spacing: 0.4px;
+  line-height: 16px;
+  text-transform: uppercase;
+}
+@utility prose-sds-caps-xxxs-600-wide {
+  font-family: var(--font-inter), Inter, -apple-system, BlinkMacSystemFont, Segoe UI, Roboto, Helvetica Neue, Helvetica, Arial, sans-serif;
+  font-size: 11px;
+  font-style: normal;
+  font-variant-numeric: normal;
+  font-weight: 600;
+  letter-spacing: 0.4px;
+  line-height: 16px;
+  text-transform: uppercase;
+}
+@utility prose-sds-caps-xxxxs-600-narrow {
+  font-family: var(--font-inter), Inter, -apple-system, BlinkMacSystemFont, Segoe UI, Roboto, Helvetica Neue, Helvetica, Arial, sans-serif;
+  font-size: 11px;
+  font-style: normal;
+  font-variant-numeric: normal;
+  font-weight: 600;
+  letter-spacing: 0.4px;
+  line-height: 16px;
+  text-transform: uppercase;
+}
+@utility prose-sds-caps-xxxxs-600-wide {
+  font-family: var(--font-inter), Inter, -apple-system, BlinkMacSystemFont, Segoe UI, Roboto, Helvetica Neue, Helvetica, Arial, sans-serif;
+  font-size: 10px;
+  font-style: normal;
+  font-variant-numeric: normal;
+  font-weight: 600;
+  letter-spacing: 0.4px;
+  line-height: 14px;
+  text-transform: uppercase;
+}
+@utility prose-sds-code-s-400-narrow {
+  font-family: IBM Plex Mono, monospace;
+  font-size: 14px;
+  font-style: normal;
+  font-variant-numeric: normal;
+  font-weight: 400;
+  letter-spacing: 0px;
+  line-height: 24px;
+}
+@utility prose-sds-code-s-400-wide {
+  font-family: IBM Plex Mono, monospace;
+  font-size: 14px;
+  font-style: normal;
+  font-variant-numeric: normal;
+  font-weight: 400;
+  letter-spacing: 0px;
+  line-height: 24px;
+}
+@utility prose-sds-code-s-500-narrow {
+  font-family: IBM Plex Mono, monospace;
+  font-size: 14px;
+  font-style: normal;
+  font-variant-numeric: normal;
+  font-weight: 500;
+  letter-spacing: 0px;
+  line-height: 24px;
+}
+@utility prose-sds-code-s-500-wide {
+  font-family: IBM Plex Mono, monospace;
+  font-size: 14px;
+  font-style: normal;
+  font-variant-numeric: normal;
+  font-weight: 500;
+  letter-spacing: 0px;
+  line-height: 24px;
+}
+@utility prose-sds-code-s-600-narrow {
+  font-family: IBM Plex Mono, monospace;
+  font-size: 14px;
+  font-style: normal;
+  font-variant-numeric: normal;
+  font-weight: 600;
+  letter-spacing: 0px;
+  line-height: 24px;
+}
+@utility prose-sds-code-s-600-wide {
+  font-family: IBM Plex Mono, monospace;
+  font-size: 14px;
+  font-style: normal;
+  font-variant-numeric: normal;
+  font-weight: 600;
+  letter-spacing: 0px;
+  line-height: 24px;
+}
+@utility prose-sds-code-xs-400-narrow {
+  font-family: IBM Plex Mono, monospace;
+  font-size: 13px;
+  font-style: normal;
+  font-variant-numeric: normal;
+  font-weight: 400;
+  letter-spacing: 0px;
+  line-height: 20px;
+}
+@utility prose-sds-code-xs-400-wide {
+  font-family: IBM Plex Mono, monospace;
+  font-size: 13px;
+  font-style: normal;
+  font-variant-numeric: normal;
+  font-weight: 400;
+  letter-spacing: 0px;
+  line-height: 20px;
+}
+@utility prose-sds-code-xs-500-narrow {
+  font-family: IBM Plex Mono, monospace;
+  font-size: 13px;
+  font-style: normal;
+  font-variant-numeric: normal;
+  font-weight: 500;
+  letter-spacing: 0px;
+  line-height: 20px;
+}
+@utility prose-sds-code-xs-500-wide {
+  font-family: IBM Plex Mono, monospace;
+  font-size: 13px;
+  font-style: normal;
+  font-variant-numeric: normal;
+  font-weight: 500;
+  letter-spacing: 0px;
+  line-height: 20px;
+}
+@utility prose-sds-code-xs-600-narrow {
+  font-family: IBM Plex Mono, monospace;
+  font-size: 13px;
+  font-style: normal;
+  font-variant-numeric: normal;
+  font-weight: 600;
+  letter-spacing: 0px;
+  line-height: 20px;
+}
+@utility prose-sds-code-xs-600-wide {
+  font-family: IBM Plex Mono, monospace;
+  font-size: 13px;
+  font-style: normal;
+  font-variant-numeric: normal;
+  font-weight: 600;
+  letter-spacing: 0px;
+  line-height: 20px;
+}
+@utility prose-sds-header-l-600-narrow {
+  font-family: var(--font-inter), Inter, -apple-system, BlinkMacSystemFont, Segoe UI, Roboto, Helvetica Neue, Helvetica, Arial, sans-serif;
+  font-size: 16px;
+  font-style: normal;
+  font-variant-numeric: normal;
+  font-weight: 600;
+  letter-spacing: 0px;
+  line-height: 22px;
+}
+@utility prose-sds-header-l-600-wide {
+  font-family: var(--font-inter), Inter, -apple-system, BlinkMacSystemFont, Segoe UI, Roboto, Helvetica Neue, Helvetica, Arial, sans-serif;
+  font-size: 18px;
+  font-style: normal;
+  font-variant-numeric: normal;
+  font-weight: 600;
+  letter-spacing: 0px;
+  line-height: 24px;
+}
+@utility prose-sds-header-m-600-narrow {
+  font-family: var(--font-inter), Inter, -apple-system, BlinkMacSystemFont, Segoe UI, Roboto, Helvetica Neue, Helvetica, Arial, sans-serif;
+  font-size: 14px;
+  font-style: normal;
+  font-variant-numeric: normal;
+  font-weight: 600;
+  letter-spacing: 0px;
+  line-height: 20px;
+}
+@utility prose-sds-header-m-600-wide {
+  font-family: var(--font-inter), Inter, -apple-system, BlinkMacSystemFont, Segoe UI, Roboto, Helvetica Neue, Helvetica, Arial, sans-serif;
+  font-size: 16px;
+  font-style: normal;
+  font-variant-numeric: normal;
+  font-weight: 600;
+  letter-spacing: 0px;
+  line-height: 22px;
+}
+@utility prose-sds-header-s-600-narrow {
+  font-family: var(--font-inter), Inter, -apple-system, BlinkMacSystemFont, Segoe UI, Roboto, Helvetica Neue, Helvetica, Arial, sans-serif;
+  font-size: 14px;
+  font-style: normal;
+  font-variant-numeric: normal;
+  font-weight: 600;
+  letter-spacing: 0.08px;
+  line-height: 20px;
+}
+@utility prose-sds-header-s-600-wide {
+  font-family: var(--font-inter), Inter, -apple-system, BlinkMacSystemFont, Segoe UI, Roboto, Helvetica Neue, Helvetica, Arial, sans-serif;
+  font-size: 14px;
+  font-style: normal;
+  font-variant-numeric: normal;
+  font-weight: 600;
+  letter-spacing: 0.08px;
+  line-height: 20px;
+}
+@utility prose-sds-header-xl-600-narrow {
+  font-family: var(--font-inter), Inter, -apple-system, BlinkMacSystemFont, Segoe UI, Roboto, Helvetica Neue, Helvetica, Arial, sans-serif;
+  font-size: 18px;
+  font-style: normal;
+  font-variant-numeric: normal;
+  font-weight: 600;
+  letter-spacing: 0px;
+  line-height: 24px;
+}
+@utility prose-sds-header-xl-600-wide {
+  font-family: var(--font-inter), Inter, -apple-system, BlinkMacSystemFont, Segoe UI, Roboto, Helvetica Neue, Helvetica, Arial, sans-serif;
+  font-size: 22px;
+  font-style: normal;
+  font-variant-numeric: normal;
+  font-weight: 600;
+  letter-spacing: 0px;
+  line-height: 30px;
+}
+@utility prose-sds-header-xs-600-narrow {
+  font-family: var(--font-inter), Inter, -apple-system, BlinkMacSystemFont, Segoe UI, Roboto, Helvetica Neue, Helvetica, Arial, sans-serif;
+  font-size: 13px;
+  font-style: normal;
+  font-variant-numeric: normal;
+  font-weight: 600;
+  letter-spacing: 0.08px;
+  line-height: 18px;
+}
+@utility prose-sds-header-xs-600-wide {
+  font-family: var(--font-inter), Inter, -apple-system, BlinkMacSystemFont, Segoe UI, Roboto, Helvetica Neue, Helvetica, Arial, sans-serif;
+  font-size: 13px;
+  font-style: normal;
+  font-variant-numeric: normal;
+  font-weight: 600;
+  letter-spacing: 0.08px;
+  line-height: 18px;
+}
+@utility prose-sds-header-xxl-600-narrow {
+  font-family: var(--font-inter), Inter, -apple-system, BlinkMacSystemFont, Segoe UI, Roboto, Helvetica Neue, Helvetica, Arial, sans-serif;
+  font-size: 22px;
+  font-style: normal;
+  font-variant-numeric: normal;
+  font-weight: 600;
+  letter-spacing: 0px;
+  line-height: 30px;
+}
+@utility prose-sds-header-xxl-600-wide {
+  font-family: var(--font-inter), Inter, -apple-system, BlinkMacSystemFont, Segoe UI, Roboto, Helvetica Neue, Helvetica, Arial, sans-serif;
+  font-size: 26px;
+  font-style: normal;
+  font-variant-numeric: normal;
+  font-weight: 600;
+  letter-spacing: 0px;
+  line-height: 34px;
+}
+@utility prose-sds-header-xxs-600-narrow {
+  font-family: var(--font-inter), Inter, -apple-system, BlinkMacSystemFont, Segoe UI, Roboto, Helvetica Neue, Helvetica, Arial, sans-serif;
+  font-size: 12px;
+  font-style: normal;
+  font-variant-numeric: normal;
+  font-weight: 600;
+  letter-spacing: 0.1px;
+  line-height: 18px;
+}
+@utility prose-sds-header-xxs-600-wide {
+  font-family: var(--font-inter), Inter, -apple-system, BlinkMacSystemFont, Segoe UI, Roboto, Helvetica Neue, Helvetica, Arial, sans-serif;
+  font-size: 12px;
+  font-style: normal;
+  font-variant-numeric: normal;
+  font-weight: 600;
+  letter-spacing: 0.1px;
+  line-height: 18px;
+}
+@utility prose-sds-header-xxxs-600-narrow {
+  font-family: var(--font-inter), Inter, -apple-system, BlinkMacSystemFont, Segoe UI, Roboto, Helvetica Neue, Helvetica, Arial, sans-serif;
+  font-size: 12px;
+  font-style: normal;
+  font-variant-numeric: normal;
+  font-weight: 600;
+  letter-spacing: 0.1px;
+  line-height: 18px;
+}
+@utility prose-sds-header-xxxs-600-wide {
+  font-family: var(--font-inter), Inter, -apple-system, BlinkMacSystemFont, Segoe UI, Roboto, Helvetica Neue, Helvetica, Arial, sans-serif;
+  font-size: 11px;
+  font-style: normal;
+  font-variant-numeric: normal;
+  font-weight: 600;
+  letter-spacing: 0.1px;
+  line-height: 16px;
+}
+@utility prose-sds-link-l-400-narrow {
+  font-family: var(--font-inter), Inter, -apple-system, BlinkMacSystemFont, Segoe UI, Roboto, Helvetica Neue, Helvetica, Arial, sans-serif;
+  font-size: 16px;
+  font-style: normal;
+  font-variant-numeric: normal;
+  font-weight: 400;
+  letter-spacing: 0px;
+  line-height: 26px;
+  text-decoration: underline;
+}
+@utility prose-sds-link-l-400-wide {
+  font-family: var(--font-inter), Inter, -apple-system, BlinkMacSystemFont, Segoe UI, Roboto, Helvetica Neue, Helvetica, Arial, sans-serif;
+  font-size: 18px;
+  font-style: normal;
+  font-variant-numeric: normal;
+  font-weight: 400;
+  letter-spacing: 0px;
+  line-height: 28px;
+  text-decoration: underline;
+}
+@utility prose-sds-link-l-500-narrow {
+  font-family: var(--font-inter), Inter, -apple-system, BlinkMacSystemFont, Segoe UI, Roboto, Helvetica Neue, Helvetica, Arial, sans-serif;
+  font-size: 16px;
+  font-style: normal;
+  font-variant-numeric: normal;
+  font-weight: 500;
+  letter-spacing: 0px;
+  line-height: 26px;
+  text-decoration: underline;
+}
+@utility prose-sds-link-l-500-wide {
+  font-family: var(--font-inter), Inter, -apple-system, BlinkMacSystemFont, Segoe UI, Roboto, Helvetica Neue, Helvetica, Arial, sans-serif;
+  font-size: 18px;
+  font-style: normal;
+  font-variant-numeric: normal;
+  font-weight: 500;
+  letter-spacing: 0px;
+  line-height: 28px;
+  text-decoration: underline;
+}
+@utility prose-sds-link-l-600-narrow {
+  font-family: var(--font-inter), Inter, -apple-system, BlinkMacSystemFont, Segoe UI, Roboto, Helvetica Neue, Helvetica, Arial, sans-serif;
+  font-size: 16px;
+  font-style: normal;
+  font-variant-numeric: normal;
+  font-weight: 600;
+  letter-spacing: 0px;
+  line-height: 26px;
+  text-decoration: underline;
+}
+@utility prose-sds-link-l-600-wide {
+  font-family: var(--font-inter), Inter, -apple-system, BlinkMacSystemFont, Segoe UI, Roboto, Helvetica Neue, Helvetica, Arial, sans-serif;
+  font-size: 18px;
+  font-style: normal;
+  font-variant-numeric: normal;
+  font-weight: 600;
+  letter-spacing: 0px;
+  line-height: 28px;
+  text-decoration: underline;
+}
+@utility prose-sds-link-m-400-narrow {
+  font-family: var(--font-inter), Inter, -apple-system, BlinkMacSystemFont, Segoe UI, Roboto, Helvetica Neue, Helvetica, Arial, sans-serif;
+  font-size: 14px;
+  font-style: normal;
+  font-variant-numeric: normal;
+  font-weight: 400;
+  letter-spacing: 0px;
+  line-height: 24px;
+  text-decoration: underline;
+}
+@utility prose-sds-link-m-400-wide {
+  font-family: var(--font-inter), Inter, -apple-system, BlinkMacSystemFont, Segoe UI, Roboto, Helvetica Neue, Helvetica, Arial, sans-serif;
+  font-size: 16px;
+  font-style: normal;
+  font-variant-numeric: normal;
+  font-weight: 400;
+  letter-spacing: 0px;
+  line-height: 26px;
+  text-decoration: underline;
+}
+@utility prose-sds-link-m-500-narrow {
+  font-family: var(--font-inter), Inter, -apple-system, BlinkMacSystemFont, Segoe UI, Roboto, Helvetica Neue, Helvetica, Arial, sans-serif;
+  font-size: 14px;
+  font-style: normal;
+  font-variant-numeric: normal;
+  font-weight: 500;
+  letter-spacing: 0px;
+  line-height: 24px;
+  text-decoration: underline;
+}
+@utility prose-sds-link-m-500-wide {
+  font-family: var(--font-inter), Inter, -apple-system, BlinkMacSystemFont, Segoe UI, Roboto, Helvetica Neue, Helvetica, Arial, sans-serif;
+  font-size: 16px;
+  font-style: normal;
+  font-variant-numeric: normal;
+  font-weight: 500;
+  letter-spacing: 0px;
+  line-height: 26px;
+  text-decoration: underline;
+}
+@utility prose-sds-link-m-600-narrow {
+  font-family: var(--font-inter), Inter, -apple-system, BlinkMacSystemFont, Segoe UI, Roboto, Helvetica Neue, Helvetica, Arial, sans-serif;
+  font-size: 14px;
+  font-style: normal;
+  font-variant-numeric: normal;
+  font-weight: 600;
+  letter-spacing: 0px;
+  line-height: 24px;
+  text-decoration: underline;
+}
+@utility prose-sds-link-m-600-wide {
+  font-family: var(--font-inter), Inter, -apple-system, BlinkMacSystemFont, Segoe UI, Roboto, Helvetica Neue, Helvetica, Arial, sans-serif;
+  font-size: 16px;
+  font-style: normal;
+  font-variant-numeric: normal;
+  font-weight: 600;
+  letter-spacing: 0px;
+  line-height: 26px;
+  text-decoration: underline;
+}
+@utility prose-sds-link-s-400-narrow {
+  font-family: var(--font-inter), Inter, -apple-system, BlinkMacSystemFont, Segoe UI, Roboto, Helvetica Neue, Helvetica, Arial, sans-serif;
+  font-size: 14px;
+  font-style: normal;
+  font-variant-numeric: normal;
+  font-weight: 400;
+  letter-spacing: 0px;
+  line-height: 24px;
+  text-decoration: underline;
+}
+@utility prose-sds-link-s-400-wide {
+  font-family: var(--font-inter), Inter, -apple-system, BlinkMacSystemFont, Segoe UI, Roboto, Helvetica Neue, Helvetica, Arial, sans-serif;
+  font-size: 14px;
+  font-style: normal;
+  font-variant-numeric: normal;
+  font-weight: 400;
+  letter-spacing: 0px;
+  line-height: 24px;
+  text-decoration: underline;
+}
+@utility prose-sds-link-s-500-narrow {
+  font-family: var(--font-inter), Inter, -apple-system, BlinkMacSystemFont, Segoe UI, Roboto, Helvetica Neue, Helvetica, Arial, sans-serif;
+  font-size: 14px;
+  font-style: normal;
+  font-variant-numeric: normal;
+  font-weight: 500;
+  letter-spacing: 0px;
+  line-height: 24px;
+  text-decoration: underline;
+}
+@utility prose-sds-link-s-500-wide {
+  font-family: var(--font-inter), Inter, -apple-system, BlinkMacSystemFont, Segoe UI, Roboto, Helvetica Neue, Helvetica, Arial, sans-serif;
+  font-size: 14px;
+  font-style: normal;
+  font-variant-numeric: normal;
+  font-weight: 500;
+  letter-spacing: 0px;
+  line-height: 24px;
+  text-decoration: underline;
+}
+@utility prose-sds-link-s-600-narrow {
+  font-family: var(--font-inter), Inter, -apple-system, BlinkMacSystemFont, Segoe UI, Roboto, Helvetica Neue, Helvetica, Arial, sans-serif;
+  font-size: 14px;
+  font-style: normal;
+  font-variant-numeric: normal;
+  font-weight: 600;
+  letter-spacing: 0px;
+  line-height: 24px;
+  text-decoration: underline;
+}
+@utility prose-sds-link-s-600-wide {
+  font-family: var(--font-inter), Inter, -apple-system, BlinkMacSystemFont, Segoe UI, Roboto, Helvetica Neue, Helvetica, Arial, sans-serif;
+  font-size: 14px;
+  font-style: normal;
+  font-variant-numeric: normal;
+  font-weight: 600;
+  letter-spacing: 0px;
+  line-height: 24px;
+  text-decoration: underline;
+}
+@utility prose-sds-link-xs-400-narrow {
+  font-family: var(--font-inter), Inter, -apple-system, BlinkMacSystemFont, Segoe UI, Roboto, Helvetica Neue, Helvetica, Arial, sans-serif;
+  font-size: 13px;
+  font-style: normal;
+  font-variant-numeric: normal;
+  font-weight: 400;
+  letter-spacing: 0px;
+  line-height: 20px;
+  text-decoration: underline;
+}
+@utility prose-sds-link-xs-400-wide {
+  font-family: var(--font-inter), Inter, -apple-system, BlinkMacSystemFont, Segoe UI, Roboto, Helvetica Neue, Helvetica, Arial, sans-serif;
+  font-size: 13px;
+  font-style: normal;
+  font-variant-numeric: normal;
+  font-weight: 400;
+  letter-spacing: 0px;
+  line-height: 20px;
+  text-decoration: underline;
+}
+@utility prose-sds-link-xs-500-narrow {
+  font-family: var(--font-inter), Inter, -apple-system, BlinkMacSystemFont, Segoe UI, Roboto, Helvetica Neue, Helvetica, Arial, sans-serif;
+  font-size: 13px;
+  font-style: normal;
+  font-variant-numeric: normal;
+  font-weight: 500;
+  letter-spacing: 0px;
+  line-height: 20px;
+  text-decoration: underline;
+}
+@utility prose-sds-link-xs-500-wide {
+  font-family: var(--font-inter), Inter, -apple-system, BlinkMacSystemFont, Segoe UI, Roboto, Helvetica Neue, Helvetica, Arial, sans-serif;
+  font-size: 13px;
+  font-style: normal;
+  font-variant-numeric: normal;
+  font-weight: 500;
+  letter-spacing: 0px;
+  line-height: 20px;
+  text-decoration: underline;
+}
+@utility prose-sds-link-xs-600-narrow {
+  font-family: var(--font-inter), Inter, -apple-system, BlinkMacSystemFont, Segoe UI, Roboto, Helvetica Neue, Helvetica, Arial, sans-serif;
+  font-size: 13px;
+  font-style: normal;
+  font-variant-numeric: normal;
+  font-weight: 600;
+  letter-spacing: 0px;
+  line-height: 20px;
+  text-decoration: underline;
+}
+@utility prose-sds-link-xs-600-wide {
+  font-family: var(--font-inter), Inter, -apple-system, BlinkMacSystemFont, Segoe UI, Roboto, Helvetica Neue, Helvetica, Arial, sans-serif;
+  font-size: 13px;
+  font-style: normal;
+  font-variant-numeric: normal;
+  font-weight: 600;
+  letter-spacing: 0px;
+  line-height: 20px;
+  text-decoration: underline;
+}
+@utility prose-sds-link-xxs-400-narrow {
+  font-family: var(--font-inter), Inter, -apple-system, BlinkMacSystemFont, Segoe UI, Roboto, Helvetica Neue, Helvetica, Arial, sans-serif;
+  font-size: 12px;
+  font-style: normal;
+  font-variant-numeric: normal;
+  font-weight: 400;
+  letter-spacing: 0.06px;
+  line-height: 18px;
+  text-decoration: underline;
+}
+@utility prose-sds-link-xxs-400-wide {
+  font-family: var(--font-inter), Inter, -apple-system, BlinkMacSystemFont, Segoe UI, Roboto, Helvetica Neue, Helvetica, Arial, sans-serif;
+  font-size: 12px;
+  font-style: normal;
+  font-variant-numeric: normal;
+  font-weight: 400;
+  letter-spacing: 0.06px;
+  line-height: 18px;
+  text-decoration: underline;
+}
+@utility prose-sds-link-xxs-500-narrow {
+  font-family: var(--font-inter), Inter, -apple-system, BlinkMacSystemFont, Segoe UI, Roboto, Helvetica Neue, Helvetica, Arial, sans-serif;
+  font-size: 12px;
+  font-style: normal;
+  font-variant-numeric: normal;
+  font-weight: 500;
+  letter-spacing: 0.06px;
+  line-height: 18px;
+  text-decoration: underline;
+}
+@utility prose-sds-link-xxs-500-wide {
+  font-family: var(--font-inter), Inter, -apple-system, BlinkMacSystemFont, Segoe UI, Roboto, Helvetica Neue, Helvetica, Arial, sans-serif;
+  font-size: 12px;
+  font-style: normal;
+  font-variant-numeric: normal;
+  font-weight: 500;
+  letter-spacing: 0.06px;
+  line-height: 18px;
+  text-decoration: underline;
+}
+@utility prose-sds-link-xxs-600-narrow {
+  font-family: var(--font-inter), Inter, -apple-system, BlinkMacSystemFont, Segoe UI, Roboto, Helvetica Neue, Helvetica, Arial, sans-serif;
+  font-size: 12px;
+  font-style: normal;
+  font-variant-numeric: normal;
+  font-weight: 600;
+  letter-spacing: 0.06px;
+  line-height: 18px;
+  text-decoration: underline;
+}
+@utility prose-sds-link-xxs-600-wide {
+  font-family: var(--font-inter), Inter, -apple-system, BlinkMacSystemFont, Segoe UI, Roboto, Helvetica Neue, Helvetica, Arial, sans-serif;
+  font-size: 12px;
+  font-style: normal;
+  font-variant-numeric: normal;
+  font-weight: 600;
+  letter-spacing: 0.06px;
+  line-height: 18px;
+  text-decoration: underline;
+}
+@utility prose-sds-link-xxxs-400-narrow {
+  font-family: var(--font-inter), Inter, -apple-system, BlinkMacSystemFont, Segoe UI, Roboto, Helvetica Neue, Helvetica, Arial, sans-serif;
+  font-size: 12px;
+  font-style: normal;
+  font-variant-numeric: normal;
+  font-weight: 400;
+  letter-spacing: 0.06px;
+  line-height: 18px;
+  text-decoration: underline;
+}
+@utility prose-sds-link-xxxs-400-wide {
+  font-family: var(--font-inter), Inter, -apple-system, BlinkMacSystemFont, Segoe UI, Roboto, Helvetica Neue, Helvetica, Arial, sans-serif;
+  font-size: 11px;
+  font-style: normal;
+  font-variant-numeric: normal;
+  font-weight: 400;
+  letter-spacing: 0.06px;
+  line-height: 16px;
+  text-decoration: underline;
+}
+@utility prose-sds-link-xxxs-500-narrow {
+  font-family: var(--font-inter), Inter, -apple-system, BlinkMacSystemFont, Segoe UI, Roboto, Helvetica Neue, Helvetica, Arial, sans-serif;
+  font-size: 12px;
+  font-style: normal;
+  font-variant-numeric: normal;
+  font-weight: 500;
+  letter-spacing: 0.06px;
+  line-height: 18px;
+  text-decoration: underline;
+}
+@utility prose-sds-link-xxxs-500-wide {
+  font-family: var(--font-inter), Inter, -apple-system, BlinkMacSystemFont, Segoe UI, Roboto, Helvetica Neue, Helvetica, Arial, sans-serif;
+  font-size: 11px;
+  font-style: normal;
+  font-variant-numeric: normal;
+  font-weight: 500;
+  letter-spacing: 0.06px;
+  line-height: 16px;
+  text-decoration: underline;
+}
+@utility prose-sds-link-xxxs-600-narrow {
+  font-family: var(--font-inter), Inter, -apple-system, BlinkMacSystemFont, Segoe UI, Roboto, Helvetica Neue, Helvetica, Arial, sans-serif;
+  font-size: 12px;
+  font-style: normal;
+  font-variant-numeric: normal;
+  font-weight: 600;
+  letter-spacing: 0.06px;
+  line-height: 18px;
+  text-decoration: underline;
+}
+@utility prose-sds-link-xxxs-600-wide {
+  font-family: var(--font-inter), Inter, -apple-system, BlinkMacSystemFont, Segoe UI, Roboto, Helvetica Neue, Helvetica, Arial, sans-serif;
+  font-size: 11px;
+  font-style: normal;
+  font-variant-numeric: normal;
+  font-weight: 600;
+  letter-spacing: 0.06px;
+  line-height: 16px;
+  text-decoration: underline;
+}
+@utility prose-sds-link-xxxxs-400-narrow {
+  font-family: var(--font-inter), Inter, -apple-system, BlinkMacSystemFont, Segoe UI, Roboto, Helvetica Neue, Helvetica, Arial, sans-serif;
+  font-size: 10px;
+  font-style: normal;
+  font-variant-numeric: normal;
+  font-weight: 400;
+  letter-spacing: 0.06px;
+  line-height: 14px;
+  text-decoration: underline;
+}
+@utility prose-sds-link-xxxxs-400-wide {
+  font-family: var(--font-inter), Inter, -apple-system, BlinkMacSystemFont, Segoe UI, Roboto, Helvetica Neue, Helvetica, Arial, sans-serif;
+  font-size: 10px;
+  font-style: normal;
+  font-variant-numeric: normal;
+  font-weight: 400;
+  letter-spacing: 0.06px;
+  line-height: 14px;
+  text-decoration: underline;
+}
+@utility prose-sds-link-xxxxs-500-narrow {
+  font-family: var(--font-inter), Inter, -apple-system, BlinkMacSystemFont, Segoe UI, Roboto, Helvetica Neue, Helvetica, Arial, sans-serif;
+  font-size: 10px;
+  font-style: normal;
+  font-variant-numeric: normal;
+  font-weight: 500;
+  letter-spacing: 0.06px;
+  line-height: 14px;
+  text-decoration: underline;
+}
+@utility prose-sds-link-xxxxs-500-wide {
+  font-family: var(--font-inter), Inter, -apple-system, BlinkMacSystemFont, Segoe UI, Roboto, Helvetica Neue, Helvetica, Arial, sans-serif;
+  font-size: 10px;
+  font-style: normal;
+  font-variant-numeric: normal;
+  font-weight: 500;
+  letter-spacing: 0.06px;
+  line-height: 14px;
+  text-decoration: underline;
+}
+@utility prose-sds-link-xxxxs-600-narrow {
+  font-family: var(--font-inter), Inter, -apple-system, BlinkMacSystemFont, Segoe UI, Roboto, Helvetica Neue, Helvetica, Arial, sans-serif;
+  font-size: 10px;
+  font-style: normal;
+  font-variant-numeric: normal;
+  font-weight: 600;
+  letter-spacing: 0.06px;
+  line-height: 14px;
+  text-decoration: underline;
+}
+@utility prose-sds-link-xxxxs-600-wide {
+  font-family: var(--font-inter), Inter, -apple-system, BlinkMacSystemFont, Segoe UI, Roboto, Helvetica Neue, Helvetica, Arial, sans-serif;
+  font-size: 10px;
+  font-style: normal;
+  font-variant-numeric: normal;
+  font-weight: 600;
+  letter-spacing: 0.06px;
+  line-height: 14px;
+  text-decoration: underline;
+}
+@utility prose-sds-tabular-s-400-narrow {
+  font-family: var(--font-inter), Inter, -apple-system, BlinkMacSystemFont, Segoe UI, Roboto, Helvetica Neue, Helvetica, Arial, sans-serif;
+  font-size: 14px;
+  font-style: normal;
+  font-variant-numeric: tabular-nums;
+  font-weight: 400;
+  letter-spacing: -0.3px;
+  line-height: 24px;
+}
+@utility prose-sds-tabular-s-400-wide {
+  font-family: var(--font-inter), Inter, -apple-system, BlinkMacSystemFont, Segoe UI, Roboto, Helvetica Neue, Helvetica, Arial, sans-serif;
+  font-size: 14px;
+  font-style: normal;
+  font-variant-numeric: tabular-nums;
+  font-weight: 400;
+  letter-spacing: -0.3px;
+  line-height: 24px;
+}
+@utility prose-sds-tabular-s-500-narrow {
+  font-family: var(--font-inter), Inter, -apple-system, BlinkMacSystemFont, Segoe UI, Roboto, Helvetica Neue, Helvetica, Arial, sans-serif;
+  font-size: 14px;
+  font-style: normal;
+  font-variant-numeric: tabular-nums;
+  font-weight: 500;
+  letter-spacing: -0.3px;
+  line-height: 24px;
+}
+@utility prose-sds-tabular-s-500-wide {
+  font-family: var(--font-inter), Inter, -apple-system, BlinkMacSystemFont, Segoe UI, Roboto, Helvetica Neue, Helvetica, Arial, sans-serif;
+  font-size: 14px;
+  font-style: normal;
+  font-variant-numeric: tabular-nums;
+  font-weight: 500;
+  letter-spacing: -0.3px;
+  line-height: 24px;
+}
+@utility prose-sds-tabular-s-600-narrow {
+  font-family: var(--font-inter), Inter, -apple-system, BlinkMacSystemFont, Segoe UI, Roboto, Helvetica Neue, Helvetica, Arial, sans-serif;
+  font-size: 14px;
+  font-style: normal;
+  font-variant-numeric: tabular-nums;
+  font-weight: 600;
+  letter-spacing: -0.3px;
+  line-height: 24px;
+}
+@utility prose-sds-tabular-s-600-wide {
+  font-family: var(--font-inter), Inter, -apple-system, BlinkMacSystemFont, Segoe UI, Roboto, Helvetica Neue, Helvetica, Arial, sans-serif;
+  font-size: 14px;
+  font-style: normal;
+  font-variant-numeric: tabular-nums;
+  font-weight: 600;
+  letter-spacing: -0.3px;
+  line-height: 24px;
+}
+@utility prose-sds-tabular-xs-400-narrow {
+  font-family: var(--font-inter), Inter, -apple-system, BlinkMacSystemFont, Segoe UI, Roboto, Helvetica Neue, Helvetica, Arial, sans-serif;
+  font-size: 13px;
+  font-style: normal;
+  font-variant-numeric: tabular-nums;
+  font-weight: 400;
+  letter-spacing: -0.3px;
+  line-height: 20px;
+}
+@utility prose-sds-tabular-xs-400-wide {
+  font-family: var(--font-inter), Inter, -apple-system, BlinkMacSystemFont, Segoe UI, Roboto, Helvetica Neue, Helvetica, Arial, sans-serif;
+  font-size: 13px;
+  font-style: normal;
+  font-variant-numeric: tabular-nums;
+  font-weight: 400;
+  letter-spacing: -0.3px;
+  line-height: 20px;
+}
+@utility prose-sds-tabular-xs-500-narrow {
+  font-family: var(--font-inter), Inter, -apple-system, BlinkMacSystemFont, Segoe UI, Roboto, Helvetica Neue, Helvetica, Arial, sans-serif;
+  font-size: 13px;
+  font-style: normal;
+  font-variant-numeric: tabular-nums;
+  font-weight: 500;
+  letter-spacing: -0.3px;
+  line-height: 20px;
+}
+@utility prose-sds-tabular-xs-500-wide {
+  font-family: var(--font-inter), Inter, -apple-system, BlinkMacSystemFont, Segoe UI, Roboto, Helvetica Neue, Helvetica, Arial, sans-serif;
+  font-size: 13px;
+  font-style: normal;
+  font-variant-numeric: tabular-nums;
+  font-weight: 500;
+  letter-spacing: -0.3px;
+  line-height: 20px;
+}
+@utility prose-sds-tabular-xs-600-narrow {
+  font-family: var(--font-inter), Inter, -apple-system, BlinkMacSystemFont, Segoe UI, Roboto, Helvetica Neue, Helvetica, Arial, sans-serif;
+  font-size: 13px;
+  font-style: normal;
+  font-variant-numeric: tabular-nums;
+  font-weight: 600;
+  letter-spacing: -0.3px;
+  line-height: 20px;
+}
+@utility prose-sds-tabular-xs-600-wide {
+  font-family: var(--font-inter), Inter, -apple-system, BlinkMacSystemFont, Segoe UI, Roboto, Helvetica Neue, Helvetica, Arial, sans-serif;
+  font-size: 13px;
+  font-style: normal;
+  font-variant-numeric: tabular-nums;
+  font-weight: 600;
+  letter-spacing: -0.3px;
+  line-height: 20px;
+}
+@utility prose-sds-tabular-xxs-400-narrow {
+  font-family: var(--font-inter), Inter, -apple-system, BlinkMacSystemFont, Segoe UI, Roboto, Helvetica Neue, Helvetica, Arial, sans-serif;
+  font-size: 12px;
+  font-style: normal;
+  font-variant-numeric: tabular-nums;
+  font-weight: 400;
+  letter-spacing: -0.25px;
+  line-height: 18px;
+}
+@utility prose-sds-tabular-xxs-400-wide {
+  font-family: var(--font-inter), Inter, -apple-system, BlinkMacSystemFont, Segoe UI, Roboto, Helvetica Neue, Helvetica, Arial, sans-serif;
+  font-size: 12px;
+  font-style: normal;
+  font-variant-numeric: tabular-nums;
+  font-weight: 400;
+  letter-spacing: -0.25px;
+  line-height: 18px;
+}
+@utility prose-sds-tabular-xxs-500-narrow {
+  font-family: var(--font-inter), Inter, -apple-system, BlinkMacSystemFont, Segoe UI, Roboto, Helvetica Neue, Helvetica, Arial, sans-serif;
+  font-size: 12px;
+  font-style: normal;
+  font-variant-numeric: tabular-nums;
+  font-weight: 500;
+  letter-spacing: -0.25px;
+  line-height: 18px;
+}
+@utility prose-sds-tabular-xxs-500-wide {
+  font-family: var(--font-inter), Inter, -apple-system, BlinkMacSystemFont, Segoe UI, Roboto, Helvetica Neue, Helvetica, Arial, sans-serif;
+  font-size: 12px;
+  font-style: normal;
+  font-variant-numeric: tabular-nums;
+  font-weight: 500;
+  letter-spacing: -0.25px;
+  line-height: 18px;
+}
+@utility prose-sds-tabular-xxs-600-narrow {
+  font-family: var(--font-inter), Inter, -apple-system, BlinkMacSystemFont, Segoe UI, Roboto, Helvetica Neue, Helvetica, Arial, sans-serif;
+  font-size: 12px;
+  font-style: normal;
+  font-variant-numeric: tabular-nums;
+  font-weight: 600;
+  letter-spacing: -0.25px;
+  line-height: 18px;
+}
+@utility prose-sds-tabular-xxs-600-wide {
+  font-family: var(--font-inter), Inter, -apple-system, BlinkMacSystemFont, Segoe UI, Roboto, Helvetica Neue, Helvetica, Arial, sans-serif;
+  font-size: 12px;
+  font-style: normal;
+  font-variant-numeric: tabular-nums;
+  font-weight: 600;
+  letter-spacing: -0.25px;
+  line-height: 18px;
+}
+@utility prose-sds-tabular-xxxs-400-narrow {
+  font-family: var(--font-inter), Inter, -apple-system, BlinkMacSystemFont, Segoe UI, Roboto, Helvetica Neue, Helvetica, Arial, sans-serif;
+  font-size: 11px;
+  font-style: normal;
+  font-variant-numeric: tabular-nums;
+  font-weight: 400;
+  letter-spacing: -0.25px;
+  line-height: 16px;
+}
+@utility prose-sds-tabular-xxxs-400-wide {
+  font-family: var(--font-inter), Inter, -apple-system, BlinkMacSystemFont, Segoe UI, Roboto, Helvetica Neue, Helvetica, Arial, sans-serif;
+  font-size: 11px;
+  font-style: normal;
+  font-variant-numeric: tabular-nums;
+  font-weight: 400;
+  letter-spacing: -0.25px;
+  line-height: 16px;
+}
+@utility prose-sds-tabular-xxxs-500-narrow {
+  font-family: var(--font-inter), Inter, -apple-system, BlinkMacSystemFont, Segoe UI, Roboto, Helvetica Neue, Helvetica, Arial, sans-serif;
+  font-size: 11px;
+  font-style: normal;
+  font-variant-numeric: tabular-nums;
+  font-weight: 500;
+  letter-spacing: -0.25px;
+  line-height: 16px;
+}
+@utility prose-sds-tabular-xxxs-500-wide {
+  font-family: var(--font-inter), Inter, -apple-system, BlinkMacSystemFont, Segoe UI, Roboto, Helvetica Neue, Helvetica, Arial, sans-serif;
+  font-size: 11px;
+  font-style: normal;
+  font-variant-numeric: tabular-nums;
+  font-weight: 500;
+  letter-spacing: -0.25px;
+  line-height: 16px;
+}
+@utility prose-sds-tabular-xxxs-600-narrow {
+  font-family: var(--font-inter), Inter, -apple-system, BlinkMacSystemFont, Segoe UI, Roboto, Helvetica Neue, Helvetica, Arial, sans-serif;
+  font-size: 11px;
+  font-style: normal;
+  font-variant-numeric: tabular-nums;
+  font-weight: 600;
+  letter-spacing: -0.25px;
+  line-height: 16px;
+}
+@utility prose-sds-tabular-xxxs-600-wide {
+  font-family: var(--font-inter), Inter, -apple-system, BlinkMacSystemFont, Segoe UI, Roboto, Helvetica Neue, Helvetica, Arial, sans-serif;
+  font-size: 11px;
+  font-style: normal;
+  font-variant-numeric: tabular-nums;
+  font-weight: 600;
+  letter-spacing: -0.25px;
+  line-height: 16px;
+}
+@utility prose-sds-tabular-xxxxs-400-narrow {
+  font-family: var(--font-inter), Inter, -apple-system, BlinkMacSystemFont, Segoe UI, Roboto, Helvetica Neue, Helvetica, Arial, sans-serif;
+  font-size: 10px;
+  font-style: normal;
+  font-variant-numeric: tabular-nums;
+  font-weight: 400;
+  letter-spacing: -0.25px;
+  line-height: 14px;
+}
+@utility prose-sds-tabular-xxxxs-400-wide {
+  font-family: var(--font-inter), Inter, -apple-system, BlinkMacSystemFont, Segoe UI, Roboto, Helvetica Neue, Helvetica, Arial, sans-serif;
+  font-size: 10px;
+  font-style: normal;
+  font-variant-numeric: tabular-nums;
+  font-weight: 400;
+  letter-spacing: -0.25px;
+  line-height: 14px;
+}
+@utility prose-sds-tabular-xxxxs-500-narrow {
+  font-family: var(--font-inter), Inter, -apple-system, BlinkMacSystemFont, Segoe UI, Roboto, Helvetica Neue, Helvetica, Arial, sans-serif;
+  font-size: 10px;
+  font-style: normal;
+  font-variant-numeric: tabular-nums;
+  font-weight: 500;
+  letter-spacing: -0.25px;
+  line-height: 14px;
+}
+@utility prose-sds-tabular-xxxxs-500-wide {
+  font-family: var(--font-inter), Inter, -apple-system, BlinkMacSystemFont, Segoe UI, Roboto, Helvetica Neue, Helvetica, Arial, sans-serif;
+  font-size: 10px;
+  font-style: normal;
+  font-variant-numeric: tabular-nums;
+  font-weight: 500;
+  letter-spacing: -0.25px;
+  line-height: 14px;
+}
+@utility prose-sds-tabular-xxxxs-600-narrow {
+  font-family: var(--font-inter), Inter, -apple-system, BlinkMacSystemFont, Segoe UI, Roboto, Helvetica Neue, Helvetica, Arial, sans-serif;
+  font-size: 10px;
+  font-style: normal;
+  font-variant-numeric: tabular-nums;
+  font-weight: 600;
+  letter-spacing: -0.25px;
+  line-height: 14px;
+}
+@utility prose-sds-tabular-xxxxs-600-wide {
+  font-family: var(--font-inter), Inter, -apple-system, BlinkMacSystemFont, Segoe UI, Roboto, Helvetica Neue, Helvetica, Arial, sans-serif;
+  font-size: 10px;
+  font-style: normal;
+  font-variant-numeric: tabular-nums;
+  font-weight: 600;
+  letter-spacing: -0.25px;
+  line-height: 14px;
+}
+@utility prose-sds-title-l-700-narrow {
+  font-family: var(--font-inter), Inter, -apple-system, BlinkMacSystemFont, Segoe UI, Roboto, Helvetica Neue, Helvetica, Arial, sans-serif;
+  font-size: 40px;
+  font-style: normal;
+  font-variant-numeric: normal;
+  font-weight: 700;
+  letter-spacing: 0px;
+  line-height: 50px;
+}
+@utility prose-sds-title-l-700-wide {
+  font-family: var(--font-inter), Inter, -apple-system, BlinkMacSystemFont, Segoe UI, Roboto, Helvetica Neue, Helvetica, Arial, sans-serif;
+  font-size: 52px;
+  font-style: normal;
+  font-variant-numeric: normal;
+  font-weight: 700;
+  letter-spacing: 0px;
+  line-height: 64px;
+}
+@utility prose-sds-title-m-700-narrow {
+  font-family: var(--font-inter), Inter, -apple-system, BlinkMacSystemFont, Segoe UI, Roboto, Helvetica Neue, Helvetica, Arial, sans-serif;
+  font-size: 32px;
+  font-style: normal;
+  font-variant-numeric: normal;
+  font-weight: 700;
+  letter-spacing: 0px;
+  line-height: 40px;
+}
+@utility prose-sds-title-m-700-wide {
+  font-family: var(--font-inter), Inter, -apple-system, BlinkMacSystemFont, Segoe UI, Roboto, Helvetica Neue, Helvetica, Arial, sans-serif;
+  font-size: 40px;
+  font-style: normal;
+  font-variant-numeric: normal;
+  font-weight: 700;
+  letter-spacing: 0px;
+  line-height: 50px;
+}
+@utility prose-sds-title-s-700-narrow {
+  font-family: var(--font-inter), Inter, -apple-system, BlinkMacSystemFont, Segoe UI, Roboto, Helvetica Neue, Helvetica, Arial, sans-serif;
+  font-size: 26px;
+  font-style: normal;
+  font-variant-numeric: normal;
+  font-weight: 700;
+  letter-spacing: 0px;
+  line-height: 34px;
+}
+@utility prose-sds-title-s-700-wide {
+  font-family: var(--font-inter), Inter, -apple-system, BlinkMacSystemFont, Segoe UI, Roboto, Helvetica Neue, Helvetica, Arial, sans-serif;
+  font-size: 32px;
+  font-style: normal;
+  font-variant-numeric: normal;
+  font-weight: 700;
+  letter-spacing: 0px;
+  line-height: 40px;
+}

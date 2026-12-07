@@ -1,0 +1,68 @@
+---
+title: Ecosystem
+description: "The grassp data portal is powered by several tools that allow uniform processing and interactive visualization of subcellular proteomics datasets."
+---
+
+# The grassp Ecosystem
+
+The grassp data portal is powered by several tools that allow uniform processing and interactive visualization of subcellular proteomics datasets. These tools are open source and available to the community, and are described in [our preprint](https://doi.org/10.64898/2026.11.23.768756). For an overview of how they fit together, see Figure 1 below.
+
+<figure>
+  <img
+    src="/ecosystem/overview.png"
+    alt="Flowchart diagram illustrating the grassp ecosystem, divided into four parts. Left column — Data generation: three boxed sample preparation approaches are shown: proximity labeling (a cell in which proteins near a labeling enzyme are tagged), organelle immunoprecipitation (a cell from which an organelle is captured with an antibody), and fractionation (a series of centrifuge tubes yielding fractions enriched for different organelles). All three feed into mass spectrometry. Top row — Raw data ingestion with Protdata: raw data (depicted as an m/z spectrum) is processed by search engines (represented by logos for FragPipe, Spectronaut, MaxQuant, and DIA-NN). Search engine output is combined with metadata and converted into AnnData format, shown as a block of colored matrices for the data and its row and column annotations with a JSON-like object icon; the protdata logo sits beside it. Middle row — Core pipeline overview: mass spectrometry is followed by an ingestion step that produces an input matrix containing three components: sample metadata (top), protein abundances (center), and protein metadata (right side, rotated vertically). An analysis step transforms this matrix into a subcellular map — visualized as a scattered point cloud where clusters of colored dots represent distinct subcellular compartments. A dissemination step then publishes the map on a visualization and sharing platform, depicted as a browser window with a wireframe globe and the address grassp.apps.biohub.org. Bottom left — Analysis in Python: four capabilities are shown: (1) Preprocessing & QC, illustrated with two violin plots in purple and teal; (2) Map annotation & Visualization, shown as a network graph with colored nodes connected by edges alongside an annotated scatter plot; (3) Experimental design, depicted as an immunoprecipitation icon combined with fractionation tubes; (4) Interoperability, shown as the grassp logo connected by arrows to scverse, C-Compass, and pRoloc. The grassp logo appears in the bottom-left corner. Bottom right — WebPortal: three rounded buttons read 'browse curated maps,' 'visualize maps interactively,' and 'cross-map queries with AI,' above a robot icon with a speech bubble saying 'thinking...'. Adjacent are two screenshots of the web portal: the datasets table and a protein page with annotation word clouds. The portal's house-shaped logo sits in the corner of this panel."
+    width={2000}
+    height={1592}
+    className="rounded-xl dark:brightness-[.88]"
+  />
+  <Figcaption>
+    Figure 1. Overview of analyzing and exploring subcellular proteomics data in
+    the grassp ecosystem. Raw data can be read into the AnnData format with our
+    protdata library. The grassp Python package is then used to create and
+    analyze subcellular maps. These maps can be shared and interactively
+    explored through the data portal. Adapted from
+    [Max Frank, ..., Manuel Leonetti, Duo Peng et al., bioRxiv 2026](https://doi.org/10.64898/2026.11.23.768756).
+  </Figcaption>
+</figure>
+
+## grassp
+
+The grassp Python package provides all the tools you need to analyze subcellular proteomics datasets in Python. It is designed to be compatible with the scverse ecosystem, so users familiar with single-cell workflows can get started quickly. grassp is agnostic to the subcellular fractionation protocol.
+
+<div className="flex flex-wrap gap-sds-m mb-sds-l">
+  <LinkButton href="https://czbiohub-sf.github.io/grassp/">Go to Docs</LinkButton>
+  <LinkButton href="https://github.com/czbiohub-sf/grassp">Go to GitHub</LinkButton>
+  <LinkButton href="https://doi.org/10.64898/2026.11.23.768756">Read the Preprint</LinkButton>
+</div>
+
+## protdata
+
+protdata is a Python package that reads the most common mass spectrometry search engine outputs into the AnnData format used by grassp. It is a dependency of grassp, but can also be used outside of subcellular proteomics. It currently supports FragPipe, DIA-NN, Spectronaut, MaxQuant and mzTab.
+
+<div className="flex gap-sds-m mb-sds-l">
+  <LinkButton href="https://protdata.sf.czbiohub.org/">Go to Docs</LinkButton>
+  <LinkButton href="https://github.com/czbiohub-sf/protdata">Go to GitHub</LinkButton>
+</div>
+
+## grasspViz
+
+grasspViz is an interactive web viewer for AnnData files produced by grassp. It lets you quickly explore QC metrics, compare datasets and share subcellular maps.
+
+<div className="flex gap-sds-m mb-sds-l">
+  <LinkButton href="https://grasspviz.apps.biohub.org/">Launch Session</LinkButton>
+  <LinkButton href="https://github.com/czbiohub-sf/grassp-viz">Go to GitHub</LinkButton>
+</div>
+
+## Data Portal API
+
+Programmatic access to all datasets and protein localization data in the grassp portal. The API supports searching, filtering, and retrieving detailed metadata. An MCP server is also available at `https://grassp.apps.biohub.org/mcp` (Streamable HTTP, no sign-in needed), allowing AI assistants like the [Biohub Chatbot](https://chatbot.apps.czbiohub.org/?agent=grassp-agent&utm_source=grassp) to query grassp data directly.
+
+
+## scverse
+
+grassp is part of the [scverse ecosystem](https://scverse.org/packages/#ecosystem). The purpose of the scverse community is to build foundational tools for single-cell omics data analysis in Python. We realized that subcellular proteomics analysis shares many similarities with single-cell transcriptomics. Instead of building graphs and embeddings of cells based on gene expression, we are building graphs and embeddings of proteins based on subcellular enrichment. This allows us to use the well-tested scverse tools (especially [AnnData](https://anndata.scverse.org/en/latest/) and [scanpy](https://scanpy.scverse.org/en/latest/)) as a basis for our tools.
+
+
+<div className="flex gap-sds-m mb-sds-l">
+  <LinkButton href="https://scverse.org/">scverse Website</LinkButton>
+</div>

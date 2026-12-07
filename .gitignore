@@ -1,0 +1,88 @@
+# See https://help.github.com/articles/ignoring-files/ for more about ignoring files.
+
+# dependencies
+/node_modules
+/.pnp
+.pnp.js
+
+# testing
+/coverage
+__pycache__/
+*.pyc
+*.pyo
+
+# next.js
+/.next/
+/out/
+
+# production
+/build
+dist
+dist-ssr
+
+# misc
+.DS_Store
+*.pem
+tsconfig.tsbuildinfo
+
+# debug
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# local env files
+.env
+.env.local
+.env.development.local
+.env.test.local
+.env.production.local
+.env*.local
+.env.*
+!.env.example
+.envrc
+
+# vercel
+.vercel
+
+# tanstack / vinxi / nitro
+.nitro
+.tanstack
+.vinxi
+.output
+.wrangler
+__unconfig*
+
+# h5ad files
+/datasets
+/generated-3d-umaps
+
+# production env
+.env.production
+cli/proteinxlocation-cli/ORTHOLOGY-ALLIANCE-JSON_COMBINED_2.json
+
+# htpasswd
+.htpasswd
+
+# misc
+todos.json
+.playwright-mcp
+*.tar.gz
+.playwright-mcp/
+.swc/
+.content-collections/
+
+# claude code worktrees
+.claude/worktrees/
+# claude code personal local settings (not shared)
+.claude/settings.local.json
+
+# playwright
+/playwright-report
+/test-results
+/playwright/.cache
+
+# Local UniProt JSON cache (dev import speedup)
+cli/proteinxlocation-cli/.uniprot-cache/
+
+# Local integrated-map h5ad cache (dev import speedup)
+cli/proteinxlocation-cli/.integrated-maps/

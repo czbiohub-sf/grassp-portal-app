@@ -1,0 +1,37 @@
+name: Bug report
+description: Report a reproducible problem with the portal.
+body:
+  - type: input
+    id: revision
+    attributes:
+      label: Revision
+      description: For a publication snapshot, use the source_commit value in SNAPSHOT.json.
+    validations:
+      required: true
+  - type: textarea
+    id: reproduction
+    attributes:
+      label: Steps to reproduce
+      description: Include the page, inputs, and steps needed to reproduce the problem.
+    validations:
+      required: true
+  - type: textarea
+    id: expected
+    attributes:
+      label: Expected and actual behavior
+    validations:
+      required: true
+  - type: textarea
+    id: environment
+    attributes:
+      label: Environment
+      description: Browser version and operating system, or Node.js and Python versions for local setup problems.
+  - type: checkboxes
+    id: privacy
+    attributes:
+      label: Before submitting
+      options:
+        - label: This report contains no credentials, private data, or personal information.
+          required: true
+        - label: This is a bug report; vulnerabilities must use the private channel in SECURITY.md.
+          required: true

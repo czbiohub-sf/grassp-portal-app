@@ -1,0 +1,70 @@
+---
+title: Home
+description: "Access comprehensive subcellular proteomics datasets and powerful analysis tools for understanding protein localization at scale"
+---
+
+<HeroSection
+  title="Subcellular Proteomics Data Portal & Analysis Platform"
+  subtitle="Access comprehensive subcellular proteomics datasets and powerful analysis tools for understanding protein localization at scale."
+  searchPlaceholder="Find your protein..."
+  chatbotUrl="https://chatbot.apps.czbiohub.org/?agent=grassp-agent&utm_source=grassp"
+  warehouseUrl="/datasets"
+/>
+
+<StatsSection
+  heading="Explore one of the largest collections of uniformly processed subcellular proteomics data"
+  description="Built with the open-source grassp ecosystem."
+  descriptionLinkText="Read the preprint"
+  descriptionLinkUrl="https://doi.org/10.64898/2026.11.23.768756"
+/>
+
+<ChatbotSection
+  heading="Query our data in natural language"
+  paragraphs={[
+    "Ever wondered how your favorite protein localizes across species or cell lines?",
+    "The Biohub Chatbot enables complex cross-dataset queries without coding knowledge.",
+    "Unleash your curiosity.",
+  ]}
+  ctaText="Try it out now"
+  ctaUrl="https://chatbot.apps.czbiohub.org/?agent=grassp-agent&utm_source=grassp"
+  screenshotSrc="/landing/chatbot-screenshot.png"
+  screenshotAlt="Screenshot of the Biohub Chatbot interface. A user message appears at the top in a purple banner reading 'Does the Itzhak 2017 dataset contain a cytosolic fraction?' Below, the AI assistant (identified by the Biohub logo) shows a collapsed 'Thinking...' section with a brain icon, followed by its response: 'I'll look up the Itzhak 2017 dataset in the grassp database to check its fractionation scheme and sample information.' Beneath the text response is a tool use card labeled 'grassp Query' with the function name 'run_aggregation,' a green sprout icon, a green 'Complete' status indicator, and a 'Show details' toggle to expand the query results."
+/>
+
+<EcosystemSection
+  heading="Explore the ecosystem"
+  description="is our Python framework for the analysis of subcellular proteomics data. It provides tools for preprocessing, localization assignment, relocalization detection and visualization. It also comes with a web-based viewer that allows for interactive quality control and visualization."
+  descriptionLinkText="grassp"
+  descriptionLinkUrl="https://czbiohub-sf.github.io/grassp/"
+  cards={[
+    {
+      title: "grassp",
+      category: "Python package",
+      subtitle:
+        "Analyze and visualize subcellular proteomics experiments, starting from raw search engine outputs.",
+      image: "/landing/grassp-logo.svg",
+      imageAlt: "grassp logo",
+      linkTitle: "grassp documentation",
+      linkUrl: "https://czbiohub-sf.github.io/grassp/",
+    },
+    {
+      title: "grasspViz",
+      category: "QC web tool",
+      subtitle:
+        "Explore AnnData files produced by grassp analysis. Check enrichments of ground truth, investigate individual proteins, and produce QC figures.",
+      image: "/landing/grasspviz-graph.svg",
+      imageAlt: "Protein network graph in grasspViz",
+      linkTitle: "grasspViz",
+      linkUrl: "https://grasspviz.apps.biohub.org/",
+    },
+    {
+      title: "protdata",
+      category: "Python package",
+      subtitle: "Read common proteomics formats into AnnData format.",
+      image: "/landing/protdata-logo.svg",
+      imageAlt: "protdata logo",
+      linkTitle: "protdata documentation",
+      linkUrl: "https://protdata.sf.czbiohub.org/",
+    },
+  ]}
+/>

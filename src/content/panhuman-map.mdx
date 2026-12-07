@@ -1,0 +1,62 @@
+## How the map was built
+
+This page summarizes the methods. The map is described in full in [our preprint](https://doi.org/10.64898/2026.11.23.768756).
+
+### Which datasets went in
+
+Of the 88 human maps in the portal when the map was built, 51 are curated as the
+**reference state** of their biological system — control, wild-type, mock-treated or
+untreated. Those 51 were integrated; every perturbation arm (drug treatment, genetic knockout, viral infection,
+growth-factor stimulation, stress, irradiation) was excluded, so the map describes the
+resting-state organization of human cells rather than a mixture of resting and perturbed
+states.
+
+The 51 maps come from 26 publications and cover 26 cell lines, together with primary
+adipose progenitor cells, post-mortem brain tissue (angular gyrus) and humanized mouse
+liver. After protein filtering they contain between 946 and 8,825 proteins each
+(median 4,368).
+
+### From individual maps to one graph
+
+Every map in the portal is represented as a protein-neighborhood graph: a
+*k*-nearest-neighbor graph over the processed abundance profiles, weighted by UMAP's
+fuzzy simplicial set membership strengths and symmetrized. Integrating graphs rather than
+raw profiles is what makes maps from different assays comparable at all — a
+differential-centrifugation map with 5–12 dense fractions and a BioID collection with
+hundreds of sparse bait-specific features share no feature axes, but both describe local
+protein relationships.
+
+Proteins were filtered jointly across all 51 networks: isoform and non-UniProt
+identifiers removed, only reviewed (Swiss-Prot) entries of the human reference proteome
+kept, and only proteins quantified in **at least 6 of the 51 maps** retained, so every
+node is supported by several independent experiments. That leaves **9,530 proteins**
+connected by **2,767,555 edges**.
+
+### Unsupervised integration with BIONIC
+
+The 51 networks were integrated with [BIONIC](https://doi.org/10.1038/s41592-022-01616-x)
+v0.2.6, a graph-attention autoencoder that learns one embedding per protein from which
+every input network can be reconstructed.
+
+The integration is **unsupervised**: no protein annotations were used for training. The
+loss is purely each network's reconstruction error, so compartment structure in the map
+is recovered from agreement between experiments, not imposed by a reference vocabulary.
+
+### Annotation
+
+The map is annotated with four vocabularies of increasing granularity: 21 consolidated
+UniProt subcellular-location terms, the full UniProt hierarchy (235 terms), a curated
+[COMPARTMENTS](https://doi.org/10.1093/database/bau012) vocabulary (790 terms) and a
+cleaned [Gene Ontology](https://doi.org/10.1038/75556) cellular-component vocabulary
+(1,824 terms).
+
+### How to read it
+
+The map is a **literature-weighted integration**, shaped by the unequal representation of
+cell lines, tissues, conditions and platforms in the source collection — not a measurement
+of one cell type. It also cannot distinguish a protein genuinely partitioning across two
+compartments at once from a protein that localizes differently between datasets.
+
+The map's assignments are best read alongside the per-dataset evidence behind them: every
+protein page shows its assignment in each individual map it was quantified in, next to its
+compartment scores from this map.

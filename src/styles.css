@@ -1,0 +1,120 @@
+@import url('https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;1,100;1,200;1,300;1,400;1,500;1,600;1,700&family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&display=swap');
+@import "tailwindcss";
+@custom-variant dark (&:where(.dark, .dark *));
+@plugin "@tailwindcss/typography";
+@import "./sds-typography.css";
+
+@theme {
+  /* SDS Spacing */
+  --spacing-sds-xxxs: 2px;
+  --spacing-sds-xxs: 4px;
+  --spacing-sds-xs: 6px;
+  --spacing-sds-s: 8px;
+  --spacing-sds-m: 12px;
+  --spacing-sds-l: 16px;
+  --spacing-sds-xl: 24px;
+  --spacing-sds-xxl: 32px;
+  --spacing-sds-xxxl: 40px;
+
+  /* SDS Border Radius */
+  --radius-sds-rounded: 20px;
+  --radius-sds-xl: 8px;
+  --radius-sds-l: 6px;
+  --radius-sds-m: 4px;
+  --radius-sds-s: 2px;
+  --radius-sds-none: 0px;
+
+  --animate-bob: bob 2s ease-in-out infinite;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html,
+body,
+#app {
+  min-height: 100%;
+}
+
+body {
+  margin: 0;
+}
+
+/* Instant dark styles before MUI CssBaseline hydrates (prevents flash).
+   Also overrides stale SSR-injected light-theme CssBaseline styles that persist
+   after hydration due to Emotion's injectFirst prepending client styles before
+   SSR styles in the cascade. Specificity (0,1,2) beats CssBaseline's body (0,0,1). */
+html.dark body {
+  background-color: #101010;
+  color: #fff;
+}
+
+/* When mobile nav drawer is open: invert progress bar to black */
+@media (max-width: 899.95px) {
+  body:has(.MuiDrawer-root) .bprogress .bar {
+    background: black !important;
+  }
+}
+
+/* When mobile nav drawer is open in dark mode: keep progress bar white */
+@media (max-width: 899.95px) {
+  .dark body:has(.MuiDrawer-root) .bprogress .bar {
+    background: white !important;
+  }
+}
+
+.page-wrap {
+  width: min(1080px, calc(100% - 2rem));
+  margin-inline: auto;
+}
+
+figcaption > p {
+  all: unset;
+}
+
+@property --streak-angle {
+  syntax: "<angle>";
+  initial-value: 0deg;
+  inherits: false;
+}
+
+.flash-outline {
+  position: relative;
+}
+
+.flash-outline::before {
+  content: "";
+  position: absolute;
+  inset: -8px;
+  border-radius: 12px;
+  padding: 2px;
+  background: conic-gradient(
+    from var(--streak-angle),
+    transparent 0%,
+    transparent 30%,
+    #3b82f6 45%,
+    #93c5fd 55%,
+    #3b82f6 65%,
+    transparent 80%,
+    transparent 100%
+  );
+  mask: linear-gradient(#fff 0 0) content-box, linear-gradient(#fff 0 0);
+  mask-composite: exclude;
+  animation: rotate-streak 1.5s linear infinite, streak-fade 3s ease-out forwards;
+  pointer-events: none;
+}
+
+@keyframes rotate-streak {
+  to { --streak-angle: 360deg; }
+}
+
+@keyframes streak-fade {
+  0%, 60% { opacity: 1; }
+  100% { opacity: 0; }
+}
+
+@keyframes bob {
+  0%, 100% { transform: translateY(0); }
+  50% { transform: translateY(-8px); }
+}

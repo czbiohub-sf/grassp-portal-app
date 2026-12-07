@@ -1,0 +1,5 @@
+.venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+ORTHOLOGY-ALLIANCE-JSON_COMBINED_2.json
